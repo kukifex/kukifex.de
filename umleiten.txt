@@ -1,0 +1,4 @@
+# Apps mit wertvollem Spielstand: kukifex.de/<App>/ oeffnet hier die alte Adresse, damit jeder seinen Stand behaelt.
+# Eine Zeile je App. Zeile loeschen = die App laeuft unter kukifex.de, dort aber mit eigenem, leerem Stand.
+LeseBOT
+BuddelKING
